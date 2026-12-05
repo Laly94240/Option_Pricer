@@ -30,5 +30,6 @@ public:
 
 	void compute();
 	double get(int, int);
+	// closed_form is an optional argument 
 	double operator()(bool closed_form = false);
 };

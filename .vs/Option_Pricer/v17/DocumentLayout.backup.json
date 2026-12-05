@@ -11,6 +11,22 @@
       "RelativeMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|solutionrelative:CRRPricer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianOption.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AsianOption.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianPutOption.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AsianPutOption.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianCallOption.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AsianCallOption.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianOption.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AsianOption.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BinaryTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|solutionrelative:BinaryTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
@@ -66,8 +82,60 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AsianPutOption.h",
+              "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianPutOption.h",
+              "RelativeDocumentMoniker": "AsianPutOption.h",
+              "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianPutOption.h",
+              "RelativeToolTip": "AsianPutOption.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T17:13:42.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AsianOption.h",
+              "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianOption.h",
+              "RelativeDocumentMoniker": "AsianOption.h",
+              "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianOption.h",
+              "RelativeToolTip": "AsianOption.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T17:13:42.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AsianCallOption.h",
+              "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianCallOption.h",
+              "RelativeDocumentMoniker": "AsianCallOption.h",
+              "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianCallOption.h",
+              "RelativeToolTip": "AsianCallOption.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T17:13:41.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AsianOption.cpp",
+              "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianOption.cpp",
+              "RelativeDocumentMoniker": "AsianOption.cpp",
+              "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\AsianOption.cpp",
+              "RelativeToolTip": "AsianOption.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T17:12:29.122Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -76,7 +144,7 @@
               "RelativeDocumentMoniker": "CRRPricer.h",
               "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\CRRPricer.h",
               "RelativeToolTip": "CRRPricer.h",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAoAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-25T18:57:20.872Z",
               "EditorCaption": ""
@@ -89,14 +157,13 @@
               "RelativeDocumentMoniker": "CRRPricer.cpp",
               "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\CRRPricer.cpp",
               "RelativeToolTip": "CRRPricer.cpp",
-              "ViewState": "AgIAABAAAAAAAAAAAAAAAAYAAABxAAAAAAAAAA==",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAYAAABxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-25T18:57:16.731Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-25T18:57:16.731Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "BinaryTree.h",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BinaryTree.h",
               "RelativeDocumentMoniker": "BinaryTree.h",
@@ -108,7 +175,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "BinaryTree.cpp",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BinaryTree.cpp",
               "RelativeDocumentMoniker": "BinaryTree.cpp",
@@ -120,7 +187,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "EuropeanVanillaOption.h",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\EuropeanVanillaOption.h",
               "RelativeDocumentMoniker": "EuropeanVanillaOption.h",
@@ -132,7 +199,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "EuropeanVanillaOption.cpp",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\EuropeanVanillaOption.cpp",
               "RelativeDocumentMoniker": "EuropeanVanillaOption.cpp",
@@ -144,7 +211,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "Option.h",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\Option.h",
               "RelativeDocumentMoniker": "Option.h",
@@ -156,7 +223,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "Option.cpp",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\Option.cpp",
               "RelativeDocumentMoniker": "Option.cpp",
@@ -168,7 +235,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
@@ -180,7 +247,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "PutOption.cpp",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\PutOption.cpp",
               "RelativeDocumentMoniker": "PutOption.cpp",
@@ -192,7 +259,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "PutOption.h",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\PutOption.h",
               "RelativeDocumentMoniker": "PutOption.h",
@@ -204,7 +271,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "CallOption.h",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\CallOption.h",
               "RelativeDocumentMoniker": "CallOption.h",
@@ -216,7 +283,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "CallOption.cpp",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\CallOption.cpp",
               "RelativeDocumentMoniker": "CallOption.cpp",
@@ -228,7 +295,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "main.h",
               "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\main.h",
               "RelativeDocumentMoniker": "main.h",
