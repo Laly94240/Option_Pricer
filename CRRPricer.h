@@ -18,7 +18,6 @@ private:
 	double _interest_rate; 
 	// used in the compute method = (R - D) / (U - D)
 	double _q;             
-
 	BinaryTree<double> _tree; // _tree(n, i) = H(n, i)
 	// To see if the tree is already computed, false by defaut
 	bool _computed;

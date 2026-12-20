@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\CRRPricer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|solutionrelative:CRRPricer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BinaryTree.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -13,10 +13,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BinaryTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|solutionrelative:BinaryTree.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BlackScholesPricer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{F9270173-989A-45F4-A5AB-47C247859D2F}|Option_Pricer.vcxproj|solutionrelative:BlackScholesPricer.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,8 +22,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CRRPricer.cpp",
+              "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\CRRPricer.cpp",
+              "RelativeDocumentMoniker": "CRRPricer.cpp",
+              "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\CRRPricer.cpp",
+              "RelativeToolTip": "CRRPricer.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-20T16:56:15.962Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
@@ -36,10 +45,9 @@
               "RelativeDocumentMoniker": "BinaryTree.h",
               "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BinaryTree.h",
               "RelativeToolTip": "BinaryTree.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-25T18:33:21.119Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-25T18:33:21.119Z"
             },
             {
               "$type": "Document",
@@ -49,35 +57,9 @@
               "RelativeDocumentMoniker": "BinaryTree.cpp",
               "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BinaryTree.cpp",
               "RelativeToolTip": "BinaryTree.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACIAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-25T18:33:16.417Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "main.cpp",
-              "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\main.cpp",
-              "RelativeDocumentMoniker": "main.cpp",
-              "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\main.cpp",
-              "RelativeToolTip": "main.cpp",
-              "ViewState": "AgIAAG4AAAAAAAAAAAAuwIcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-18T21:00:23.007Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BlackScholesPricer.cpp",
-              "DocumentMoniker": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BlackScholesPricer.cpp",
-              "RelativeDocumentMoniker": "BlackScholesPricer.cpp",
-              "ToolTip": "C:\\Users\\laly9\\OneDrive\\Documents\\GitHub\\Option_Pricer\\BlackScholesPricer.cpp",
-              "RelativeToolTip": "BlackScholesPricer.cpp",
-              "ViewState": "AgIAABUAAAAAAAAAAAAAAEMAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-12-20T14:15:37.405Z",
               "EditorCaption": ""
             }
           ]

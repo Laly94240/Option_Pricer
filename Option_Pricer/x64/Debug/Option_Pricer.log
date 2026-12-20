@@ -1,9 +1,16 @@
-﻿  BlackScholesPricer.cpp
-  BinaryTree.cpp
+﻿  AsianCallOption.cpp
+  AsianOption.cpp
+C:\Users\laly9\OneDrive\Documents\GitHub\Option_Pricer\AsianOption.cpp(15,8): warning C4267: 'initialisation' : conversion de 'size_t' en 'int', perte possible de données
+  AsianPutOption.cpp
+  BlackScholesPricer.cpp
   CRRPricer.cpp
+  CallOption.cpp
   EuropeanDigitalCallOption.cpp
   EuropeanDigitalOption.cpp
   EuropeanDigitalPutOption.cpp
+  EuropeanVanillaOption.cpp
   main.cpp
+  Option.cpp
+  PutOption.cpp
   Génération de code en cours...
   Option_Pricer.vcxproj -> C:\Users\laly9\OneDrive\Documents\GitHub\Option_Pricer\x64\Debug\Option_Pricer.exe

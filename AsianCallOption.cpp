@@ -1,4 +1,5 @@
 #include "AsianCallOption.h"
+#include "AsianOption.h"
 #include <vector>
 
 AsianCallOption::AsianCallOption(double strike, std::vector<double> path) :AsianOption(path) {

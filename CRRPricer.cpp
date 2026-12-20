@@ -10,6 +10,8 @@ CRRPricer::CRRPricer(Option* option, int depth, double asset_price, double up, d
 	// Here we check for the basic conditions 
 	if (_option == nullptr)
 		throw invalid_argument("Option cannot be null");
+	if (_option->isAsianOption())
+		throw invalid_argument("CRRPricer cannot price Asian options");
 	if (depth < 0)
 		throw invalid_argument("Depth must be nonnegative");
 	if (asset_price <= 0)
@@ -37,7 +39,9 @@ void CRRPricer::compute()
 {
 	// Payoffs at maturity: H(N, i) = h(S(N, i))
 	for (int i = 0; i <= _depth; ++i)
+	{
 		_tree.setNode(_depth, i, _option->payoff(stockPrice(_depth, i)));
+	}
 
 	// Backward induction: H(n, i) = (q H(n+1, i+1) + (1-q) H(n+1, i)) / (1+R)
 	for (int n = _depth - 1; n >= 0; --n)

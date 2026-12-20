@@ -4,11 +4,10 @@
 
 class AsianOption : public Option {
 public:
-	AsianOption(vector<double> TimeSteps);
-	vector<double> getTimeSteps();
-	double payoffPath(std::vector<double> path) override;
-	bool isAsianOption() override;
+	AsianOption(std::vector<double> TimeSteps);
+	std::vector<double> getTimeSteps();
+	double payoffPath(std::vector<double> path) const override;
+	bool isAsianOption() const override;
 private:
-	vector<double> TimeSteps;
+	std::vector<double> TimeSteps;
 };
-
