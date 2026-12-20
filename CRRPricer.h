@@ -1,6 +1,7 @@
 #pragma once
 #include "Option.h"
 #include "BinaryTree.h"
+#include <cmath>
 
 class CRRPricer
 {

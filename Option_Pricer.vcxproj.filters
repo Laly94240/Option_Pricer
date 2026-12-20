@@ -33,9 +33,7 @@
     <ClCompile Include="BlackScholesPricer.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
-    <ClCompile Include="BinaryTree.cpp">
-      <Filter>Fichiers sources</Filter>
-    </ClCompile>
+   
     <ClCompile Include="CRRPricer.cpp">
       <Filter>Fichiers sources</Filter>
     </ClCompile>
