@@ -2,10 +2,11 @@
 #include "AsianOption.h"
 #include <vector>
 
-class AsianPutOption {
+class AsianPutOption : public AsianOption
+{
 public:
-	AsianPutOption(double strike, std::vector<double> path);
+	AsianPutOption(std::vector<double> timeSteps, double strike);
 	double payoff(double z) const override;
 private:
-	double strike;
+	double _strike;
 };

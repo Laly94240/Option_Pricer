@@ -1,13 +1,11 @@
 #include "AsianCallOption.h"
-#include <vector>
 
-AsianCallOption::AsianCallOption(double strike, std::vector<double> path) :AsianOption(path) {
-	this->strike = strike;
+AsianCallOption::AsianCallOption(std::vector<double> timeSteps, double strike)
+	: AsianOption(timeSteps), _strike(strike)
+{
 }
 
-double AsianCallOption:: payoff(double z) const {
-	if (z-strike > 0) {
-		return z-strike;
-	}
-	return 0;
+double AsianCallOption::payoff(double z) const
+{
+	return z > _strike ? z - _strike : 0.0;
 }
