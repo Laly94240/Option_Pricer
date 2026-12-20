@@ -3,6 +3,7 @@
 #include "MT.h"
 #include <cmath>
 #include <stdexcept>
+#include <limits>
 
 BlackScholesMCPricer::BlackScholesMCPricer(Option* option, double initial_price, double interest_rate, double volatility)
 	: _option(option), _initial_price(initial_price), _interest_rate(interest_rate),
@@ -61,11 +62,16 @@ double BlackScholesMCPricer::operator()() const
 		throw std::logic_error("No path generated yet: call generate() first");
 	return _estimate;
 }
-
 std::vector<double> BlackScholesMCPricer::confidenceInterval() const
 {
-	if (_nbPaths < 2)
-		throw std::logic_error("Not enough paths for a confidence interval");
+	// Moins de 100 trajectoires : l'approximation normale n'est pas fiable
+	// (par exemple, si les 10 premiers payoffs valent tous 0, l'ecart-type vaut 0
+	// et l'intervalle serait de largeur nulle). On renvoie un intervalle infini.
+	if (_nbPaths < 100)
+	{
+		double inf = std::numeric_limits<double>::infinity();
+		return { -inf, inf };
+	}
 	double n = _nbPaths;
 	double variance = (_sumSquares - n * _estimate * _estimate) / (n - 1.0);
 	double halfWidth = 1.96 * std::sqrt(variance / n);

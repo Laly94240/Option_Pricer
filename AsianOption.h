@@ -2,13 +2,13 @@
 #include "Option.h"
 #include <vector>
 
-class AsianOption : public Option {
+class AsianOption : public Option
+{
 public:
-	AsianOption(vector<double> TimeSteps);
-	vector<double> getTimeSteps();
+	AsianOption(std::vector<double> timeSteps);
+	std::vector<double> getTimeSteps() const;
 	double payoffPath(std::vector<double> path) override;
 	bool isAsianOption() override;
 private:
-	vector<double> TimeSteps;
+	std::vector<double> _timeSteps;
 };
-
