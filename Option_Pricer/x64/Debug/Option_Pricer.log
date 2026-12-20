@@ -1,4 +1,9 @@
-﻿  CRRPricer.cpp
+﻿  BlackScholesPricer.cpp
+  BinaryTree.cpp
+  CRRPricer.cpp
+  EuropeanDigitalCallOption.cpp
+  EuropeanDigitalOption.cpp
+  EuropeanDigitalPutOption.cpp
   main.cpp
   Génération de code en cours...
   Option_Pricer.vcxproj -> C:\Users\laly9\OneDrive\Documents\GitHub\Option_Pricer\x64\Debug\Option_Pricer.exe
