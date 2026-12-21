@@ -10,7 +10,7 @@ template <typename T>
 void BinaryTree<T>::setDepth(int depth)
 {
 	_depth = depth;
-	_tree.assign(depth + 1, vector<T>());
+	_tree.resize(depth + 1);
 	for (int i = 0; i <= depth; ++i)
 		_tree[i].resize(i + 1); // n+1 noeuds au niveau n (arbre recombinant)
 }

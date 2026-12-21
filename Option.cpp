@@ -17,3 +17,8 @@ bool Option::isAsianOption() const
 {
 	return false;
 }
+
+bool Option::isAmericanOption() const
+{
+	return false;
+}

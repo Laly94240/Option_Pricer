@@ -4,7 +4,7 @@
 
 class AsianCallOption : public AsianOption {
 public:
-	AsianCallOption(double strike, std::vector<double> path);
+	AsianCallOption(std::vector<double> path, double strike);
 	double payoff(double z) const override;
 private:
 	double strike;

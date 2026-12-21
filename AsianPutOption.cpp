@@ -1,7 +1,7 @@
 #include "AsianPutOption.h"
 #include <vector>
 
-AsianPutOption::AsianPutOption(double strike, std::vector<double> path) :AsianOption(path) {
+AsianPutOption::AsianPutOption(std::vector<double> path, double strike) :AsianOption(path) {
 	this->strike = strike;
 }
 

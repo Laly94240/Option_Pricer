@@ -2,7 +2,7 @@
 #include "AsianOption.h"
 #include <vector>
 
-AsianCallOption::AsianCallOption(double strike, std::vector<double> path) :AsianOption(path) {
+AsianCallOption::AsianCallOption(std::vector<double> path, double strike) :AsianOption(path) {
 	this->strike = strike;
 }
 
