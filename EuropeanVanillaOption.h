@@ -1,7 +1,7 @@
 #pragma once
 #include "Option.h"
 
-enum optionType { Call, Put };
+enum class optionType { call, put };
 
 class EuropeanVanillaOption : public Option
 {
@@ -9,7 +9,7 @@ class EuropeanVanillaOption : public Option
 
 public:
 	EuropeanVanillaOption(double expiry, double strike);
-	virtual optionType getOptionType() const = 0;
+	virtual optionType GetOptionType() const = 0;
 
 protected:
 	double getStrike() const;

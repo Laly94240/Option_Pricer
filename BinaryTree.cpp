@@ -3,8 +3,7 @@
 #include <iostream>
 #include <sstream>
 #include <string>
-
-using namespace std;
+#include <cstddef>
 
 template <typename T>
 void BinaryTree<T>::setDepth(int depth)
@@ -31,24 +30,24 @@ template <typename T>
 void BinaryTree<T>::display() const
 {
 	// ostringstream : un double 20.0 s'affiche "20" (comme sur la figure du sujet)
-	size_t maxLen = 1;
-	vector<vector<string>> text(_depth + 1);
+	std::size_t maxLen = 1;
+	std::vector<std::vector<std::string>> text(_depth + 1);
 	for (int n = 0; n <= _depth; ++n)
 	{
 		for (int j = 0; j <= n; ++j)
 		{
-			ostringstream oss;
+			std::ostringstream oss;
 			oss << _tree[n][j];
-			string s = oss.str();
-			maxLen = max(maxLen, s.size());
+			std::string s = oss.str();
+			maxLen = std::max(maxLen, s.size());
 			text[n].push_back(s);
 		}
 	}
 
-	int w = max(2, ((int)maxLen + 2) / 2); // demi-ecart horizontal parent -> enfant
+	int w = std::max(2, ((int)maxLen + 2) / 2); // demi-ecart horizontal parent -> enfant
 	int offset = (int)maxLen;
 	int width = 2 * _depth * w + 2 * offset + 2;
-	vector<string> lines(2 * _depth + 1, string(width, ' '));
+	std::vector<std::string> lines(2 * _depth + 1, std::string(width, ' '));
 
 	// Noeuds : le noeud (n, j) est centre en x = offset + (N - n + 2j) * w
 	for (int n = 0; n <= _depth; ++n)
@@ -74,8 +73,8 @@ void BinaryTree<T>::display() const
 		}
 	}
 
-	for (const string& line : lines)
-		cout << line << endl;
+	for (const std::string& line : lines)
+		std::cout << line << std::endl;
 }
 
 // Instanciations explicites : necessaires car l'implementation du template est dans ce .cpp.

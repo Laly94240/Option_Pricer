@@ -4,10 +4,11 @@
 #include <cmath>
 #include <stdexcept>
 #include <limits>
+#include <vector>
 
 BlackScholesMCPricer::BlackScholesMCPricer(Option* option, double initial_price, double interest_rate, double volatility)
 	: _option(option), _initial_price(initial_price), _interest_rate(interest_rate),
-	  _volatility(volatility), _nbPaths(0), _estimate(0.0), _sumSquares(0.0)
+	_volatility(volatility), _nbPaths(0), _sum(0.0), _sumSquares(0.0)
 {
 	if (option == nullptr)
 		throw std::invalid_argument("Option cannot be null");
@@ -20,37 +21,36 @@ int BlackScholesMCPricer::getNbPaths() const
 
 void BlackScholesMCPricer::generate(int nb_paths)
 {
-	if (nb_paths <= 0)
-		throw std::invalid_argument("nb_paths must be positive");
-
-	std::vector<double> times;
-	if (_option->isAsianOption())
-		times = static_cast<AsianOption*>(_option)->getTimeSteps();
-	else
-		times.push_back(_option->getExpiry());
-
-	double r = _interest_rate, sigma = _volatility;
-	double discount = std::exp(-r * _option->getExpiry());
-	double sumNew = 0.0;
-	std::vector<double> path(times.size());
-
-	for (int p = 0; p < nb_paths; ++p)
-	{
-		double S = _initial_price;
-		double previous = 0.0;
-		for (size_t k = 0; k < times.size(); ++k)
-		{
-			double dt = times[k] - previous;
-			S *= std::exp((r - 0.5 * sigma * sigma) * dt + sigma * std::sqrt(dt) * MT::rand_norm());
-			path[k] = S;
-			previous = times[k];
-		}
-		double x = discount * _option->payoffPath(path);
-		sumNew += x;
-		_sumSquares += x * x;
+	if (nb_paths <= 0) {
+		throw std::invalid_argument("Number of paths must be positive");
 	}
+	std::vector<double> date;
 
-	_estimate = (_estimate * _nbPaths + sumNew) / (_nbPaths + nb_paths);
+	if (_option->isAsianOption()) {
+		AsianOption* asian = static_cast<AsianOption*>(_option);
+		date = asian->getTimeSteps();
+	}
+	else {
+		date.push_back(_option->getExpiry());
+	}
+	for (int i = 0; i < nb_paths; i++) {
+		double S = _initial_price;
+		double previous_time = 0.0;
+		std::vector<double> price_simu;
+		for (int j = 0; j < date.size(); j++) {
+			double dt = date[j] - previous_time;
+			double Z = MT::rand_norm();
+			double drift = (_interest_rate - std::pow(_volatility, 2) / 2) * dt;
+			double diffusion = _volatility * std::sqrt(dt) * Z;
+			S = S * std::exp(drift + diffusion);
+			price_simu.push_back(S);
+			previous_time = date[j];
+		}
+		double payoff = _option->payoffPath(price_simu);
+		double X = std::exp(-_interest_rate * _option->getExpiry()) * payoff;
+		_sum += X;
+		_sumSquares += X * X;
+	}
 	_nbPaths += nb_paths;
 }
 
@@ -58,18 +58,24 @@ double BlackScholesMCPricer::operator()() const
 {
 	if (_nbPaths == 0)
 		throw std::logic_error("No path generated yet: call generate() first");
-	return _estimate;
+
+	return _sum / _nbPaths;
 }
 
 std::vector<double> BlackScholesMCPricer::confidenceInterval() const
 {
-	if (_nbPaths < 100)
-	{
-		double inf = std::numeric_limits<double>::infinity();
-		return { -inf, inf };
+	if (_nbPaths < 2) {
+		throw std::logic_error("Not enough paths");
 	}
-	double n = _nbPaths;
-	double variance = (_sumSquares - n * _estimate * _estimate) / (n - 1.0);
-	double halfWidth = 1.96 * std::sqrt(variance / n);
-	return { _estimate - halfWidth, _estimate + halfWidth };
+
+	double mean = _sum / _nbPaths;
+	double variance = (_sumSquares - std::pow(_sum, 2) / _nbPaths) / (_nbPaths - 1);
+
+	if (variance < 0) {
+		variance = 0;
+	}
+
+	double margin = 1.96 * std::sqrt(variance / _nbPaths);
+
+	return { mean - margin, mean + margin };
 }

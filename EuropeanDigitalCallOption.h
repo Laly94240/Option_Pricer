@@ -5,6 +5,6 @@ class EuropeanDigitalCallOption : public EuropeanDigitalOption
 {
 public:
 	EuropeanDigitalCallOption(double expiry, double strike);
-	optionType getOptionType() const override;
+	optionType GetOptionType() const override;
 	double payoff(double) const override;
 };

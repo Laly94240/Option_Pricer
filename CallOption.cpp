@@ -1,15 +1,14 @@
 #include "CallOption.h"
 #include <algorithm>
-using namespace std;
 
 CallOption::CallOption(double expiry, double strike) : EuropeanVanillaOption(expiry, strike) {}
 
-optionType CallOption::getOptionType() const
+optionType CallOption::GetOptionType() const
 {
-	return Call;
+	return optionType::call;
 }
 
 double CallOption::payoff(double spotPrice) const
 {
-	return max(spotPrice - getStrike(), 0.0);
+	return std::max(spotPrice - getStrike(), 0.0);
 }

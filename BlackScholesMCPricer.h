@@ -19,6 +19,6 @@ private:
 	double _volatility;
 
 	int _nbPaths;
-	double _estimate;
+	double _sum;
 	double _sumSquares;
 };

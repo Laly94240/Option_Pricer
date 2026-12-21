@@ -6,22 +6,15 @@
 class CRRPricer
 {
 private:
-	Option* _option;
-	// N
-	int _depth; 
-	// S0
-	double _asset_price;  
-	// U
-	double _up;       
-	// D
-	double _down;    
-	// R
-	double _interest_rate; 
-	// used in the compute method = (R - D) / (U - D)
+	Option* _option; //N
+	int _depth; //S0
+	double _asset_price;  //U
+	double _up;  //D     
+	double _down; //R
+	double _interest_rate; // used in the compute method = (R - D) / (U - D)
 	double _q;             
 	BinaryTree<double> _tree; // _tree(n, i) = H(n, i)
-	BinaryTree<bool> _exercise;
-	// To see if the tree is already computed, false by defaut
+	BinaryTree<bool> _exercise; // To see if the tree is already computed, false by defaut
 	bool _computed;
 
 	void init();
@@ -33,7 +26,6 @@ public:
 
 	void compute();
 	double get(int, int);
-	bool getExercise(int, int);
-	// closed_form is an optional argument 
+	bool getExercise(int, int); // closed_form is an optional argument 
 	double operator()(bool closed_form = false);
 };

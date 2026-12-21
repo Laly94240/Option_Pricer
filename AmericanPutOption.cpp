@@ -7,5 +7,8 @@ AmericanPutOption::AmericanPutOption(double expiry, double strike)
 
 double AmericanPutOption::payoff(double z) const
 {
-	return getStrike() > z ? getStrike() - z : 0.0;
+    if (getStrike() - z > 0) {
+        return getStrike() - z;
+    }
+    return 0;
 }

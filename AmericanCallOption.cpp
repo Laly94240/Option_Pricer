@@ -7,5 +7,8 @@ AmericanCallOption::AmericanCallOption(double expiry, double strike)
 
 double AmericanCallOption::payoff(double z) const
 {
-	return z > getStrike() ? z - getStrike() : 0.0;
+    if (z - getStrike() > 0) {
+        return z - getStrike();
+    }
+    return 0;
 }

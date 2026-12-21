@@ -1,4 +1,5 @@
 #include "Option.h"
+#include <stdexcept>
 
 Option::Option(double expiry) : _expiry(expiry)
 {
@@ -10,6 +11,9 @@ double Option::getExpiry() const
 }
 double Option::payoffPath(std::vector<double> path) const
 {
+	if (path.empty()) {
+		throw std::invalid_argument("Path cannot be empty");
+	}
 	return payoff(path.back());
 }
 

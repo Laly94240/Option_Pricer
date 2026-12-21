@@ -2,9 +2,9 @@
 
 EuropeanDigitalPutOption::EuropeanDigitalPutOption(double expiry, double strike) : EuropeanDigitalOption(expiry, strike) {}
 
-optionType EuropeanDigitalPutOption::getOptionType() const
+optionType EuropeanDigitalPutOption::GetOptionType() const
 {
-	return Put;
+	return optionType::put;
 }
 
 double EuropeanDigitalPutOption::payoff(double spotPrice) const

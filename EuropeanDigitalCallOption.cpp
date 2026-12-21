@@ -2,9 +2,9 @@
 
 EuropeanDigitalCallOption::EuropeanDigitalCallOption(double expiry, double strike): EuropeanDigitalOption(expiry, strike) {}
 
-optionType EuropeanDigitalCallOption::getOptionType() const
+optionType EuropeanDigitalCallOption::GetOptionType() const
 {
-	return Call;
+	return optionType::call;
 }
 
 double EuropeanDigitalCallOption::payoff(double spotPrice) const
